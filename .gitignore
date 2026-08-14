@@ -1,0 +1,22 @@
+# Database files -- generated locally, not source code.
+# The real Chinook database is a public download (see README for the link)
+# rather than committing a binary file to the repo.
+*.db
+*.sqlite
+*.db.sqlite
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated results / logs
+ablation_results.json
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
