@@ -80,8 +80,3 @@ pip install requests streamlit pandas
 | `ablation.py` / `baseline.py` | Full pipeline vs. naive baseline comparison |
 | `app.py` | Streamlit demo interface |
 
-## Limitations
-
-- Local CPU inference is slower than a cloud API (seconds to under a minute per question, hardware-dependent)
-- The empty-result self-correction handles one mismatched value at a time, not multiple ambiguous candidates
-- Benchmark is 8 hand-written questions — solid as a proof of concept, not exhaustive
